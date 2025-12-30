@@ -1,0 +1,15 @@
+{
+  "name": "archivos-balanza-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "server-unificado.js",
+  "scripts": {
+    "start": "node server-unificado.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "ws": "^8.18.3"
+  }
+}

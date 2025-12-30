@@ -1,0 +1,101 @@
+.toolbar {
+  width: 220px;
+  padding: 20px;
+  background-color: #164773;
+  border-right: 1px solid #e6e8eb;
+  box-sizing: border-box;
+}
+
+.toolbar h1 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 14px 0;
+  color: #fff;
+}
+
+.toolbar button {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px 14px;
+  background-color: #164773;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.10);
+  transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.06s ease;
+  position: relative;
+  padding-left: 38px;
+}
+
+.toolbar button::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.toolbar button:hover {
+  background-color: #164773;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.toolbar button:active {
+  transform: translateY(1px);
+}
+
+.toolbar button.is-active {
+  background-color: #164773;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18), inset 0 0 0 999px rgba(0, 0, 0, 0.22);
+}
+
+.toolbar button.is-active::before {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.toolbar button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.toolbar button:focus-visible {
+  outline: 2px solid rgba(22, 71, 115, 0.35);
+  outline-offset: 2px;
+}
+
+.canvas-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 20px;
+  padding-top: 20px;
+}
+
+
+
+.canvas-controls {
+  margin-bottom: 20px;
+}
+
+.canvas-controls button {
+  margin-left: 20px;
+  padding: 8px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.canvas-stage-wrapper {
+  margin-top: 20px;
+}
